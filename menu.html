@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Bites | Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Fresh <span>Bites</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a class="active" href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <p class="headingg">MADE FRESH FOR YOU</p>
+            <h1>Our Menu</h1>
+            <p>Find something delicious to enjoy today.</p>
+        </section>
+
+        <section class="menu-section section">
+            <div class="menu-tools">
+                <div>
+                    <p class="headingg">TAKE A LOOK</p>
+                    <h2>Find your favourite</h2>
+                </div>
+                <input type="text" id="menuSearch" placeholder="Search food..." aria-label="Search menu items">
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-button selected" type="button" data-category="all">All</button>
+                <button class="filter-button" type="button" data-category="main">Main dishes</button>
+                <button class="filter-button" type="button" data-category="dessert">Desserts</button>
+                <button class="filter-button" type="button" data-category="drink">Drinks</button>
+            </div>
+
+            <p id="resultCount" class="result-count">Showing all menu items</p>
+
+            <div class="menu-grid" id="menuGrid">
+                <article class="menu-card" data-category="main"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Classic burger"><div><h3>Classic Burger</h3><p>Beef patty, lettuce, tomato and house sauce.</p><strong>$12.00</strong></div></article>
+                <article class="menu-card" data-category="main"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Creamy pasta"><div><h3>Creamy Pasta</h3><p>Pasta with a creamy garlic sauce.</p><strong>$14.00</strong></div></article>
+                <article class="menu-card" data-category="main"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80" alt="Chicken wrap"><div><h3>Chicken Wrap</h3><p>Grilled chicken, lettuce and tomato.</p><strong>$11.00</strong></div></article>
+                <article class="menu-card" data-category="main"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Garden salad"><div><h3>Garden Salad</h3><p>Fresh greens, cucumber and tomato.</p><strong>$10.00</strong></div></article>
+                <article class="menu-card" data-category="dessert"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="Chocolate dessert"><div><h3>Chocolate Brownie</h3><p>A soft and rich chocolate treat.</p><strong>$5.00</strong></div></article>
+                <article class="menu-card" data-category="drink"><img src="https://images.unsplash.com/photo-1513558161293-c452e1c6c7e8?auto=format&fit=crop&w=700&q=80" alt="Fresh lemonade"><div><h3>Fresh Lemonade</h3><p>Fresh lemon juice with a little sweetness.</p><strong>$4.00</strong></div></article>
+            </div>
+            <p id="noResults" class="no-results" hidden>No food items found. Try another search.</p>
+            <p class="menu-note">Please tell us about any food allergies when ordering.</p>
+            <div class="center"><a class="button button-dark" href="contact.html">Ask About an Order</a></div>
+        </section>
+    </main>
+    <footer><p>© 2026 Fresh Bites</p></footer>
+</body>
+</html>

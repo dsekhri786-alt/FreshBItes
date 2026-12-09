@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Bites | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Fresh <span>Bites</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <p class="headingg">LET'S TALK FOOD</p>
+            <h1>Contact Us</h1>
+            <p>Questions, feedback or a special request? Send us a message.</p>
+        </section>
+
+        <section class="contact-section section">
+            <div class="contact-details">
+                <p class="headingg">GET IN TOUCH</p>
+                <h2>Visit Fresh Bites</h2>
+                <p>We are happy to help with menu questions and order requests.</p>
+                <div class="detail-line"><strong>Address</strong><span>888 Fraser Highway, Surrey, BC</span></div>
+                <div class="detail-line"><strong>Phone</strong><span>652-666-8888</span></div>
+                <div class="detail-line"><strong>Email</strong><span>freshbites@gmail.com</span></div>
+                <div class="detail-line"><strong>Hours</strong><span>Monday–Saturday, 10 AM–8 PM</span></div>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+                <h2>Send a message</h2>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="orderType">What is your message about?</label>
+                <select id="orderType" name="orderType">
+                    <option value="General question">General question</option>
+                    <option value="Food order">Food order</option>
+                    <option value="Event or catering">Event or catering</option>
+                    <option value="Feedback">Feedback</option>
+                </select>
+
+                <label for="date">Preferred date (optional)</label>
+                <input type="date" id="date" name="date">
+
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+                <button class="button" type="submit">Send Message</button>
+                <p id="formMessage" class="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer><p>© 2026 Fresh Bites</p></footer>
+</body>
+</html>
